@@ -15,7 +15,9 @@ Main points:
 
 3. The application must be able to interact with the current TranscribersOfReddit bot via JSON API. 
 
-4. Users should be able to authenticate themselves with Reddit's servers so they can post from the application to the transcribers of reddit subreddit, and other subreddits we are transcribing for. 
+4. Users should be able to authenticate themselves with Reddit's servers. 
+
+5. Users will be able to post from the application to the transcribers of reddit subreddit (ie, claiming a post), and the subreddit where the image being transcribed was submitted to. 
 
 5. The application will have functionality similar to the [Transcribe Helper](https://pejmanpoh.github.io/?).
 
