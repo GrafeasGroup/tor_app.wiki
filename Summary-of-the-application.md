@@ -3,7 +3,6 @@ Welcome to the tor_app wiki!
 
 # What we're aiming to achieve here
 
-We are creating an [Electron](https://electronjs.org/) based application for the ease of transcribing image based posts across internet. This means a desktop application. 
 
  We are aiming to create an interface so our users don't have to navigate Reddit to claim, transcribe, and submit. We want to have one place for it, so if we branch out, functionality is there to navigate from Reddit to Facebook, to Twitter for example.
 
