@@ -17,5 +17,5 @@ Main points:
 
 4. Users should be able to authenticate themselves with Reddit's servers so they can post from the application to the transcribers of reddit subreddit, and other subreddits we are transcribing for. 
 
-5. The application will have functionality similarly to the [Transcribe Helper](https://pejmanpoh.github.io/?).
+5. The application will have functionality similar to the [Transcribe Helper](https://pejmanpoh.github.io/?).
 
